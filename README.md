@@ -85,6 +85,7 @@ _Last updated: 2025-10-03_
   - **ChipFlow**, **RapidSilicon** – RTL generation + FPGA/EDA automation.  
   - **Stealth-mode AI+EDA startups** (2024–2025).  
 - **VC activity** – AI+Chip Design emerging thesis; early funding since 2023.
+- **[ReMynd](https://remyndai.com)** – Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ---
 
